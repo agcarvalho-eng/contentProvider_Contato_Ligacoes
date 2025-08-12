@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/fragmentoMenu">
+
+    <fragment
+        android:id="@+id/fragmentoMenu"
+        android:name="com.example.contentprovider.ui.menu.FragmentoMenu"
+        android:label="Menu Principal"
+        tools:layout="@layout/fragmento_menu" >
+        <action
+            android:id="@+id/action_fragmentoMenu_to_fragmentoContatos"
+            app:destination="@id/fragmentoContatos" />
+        <action
+            android:id="@+id/action_fragmentoMenu_to_fragmentoLigacoes"
+            app:destination="@id/fragmentoLigacoes" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragmentoContatos"
+        android:name="com.example.contentprovider.ui.contatos.FragmentoContatos"
+        android:label="Contatos"
+        tools:layout="@layout/fragmento_contatos" />
+    <fragment
+        android:id="@+id/fragmentoLigacoes"
+        android:name="com.example.contentprovider.ui.ligacoes.FragmentoLigacoes"
+        android:label="Histórico de Ligações"
+        tools:layout="@layout/fragmento_ligacoes" />
+</navigation>
